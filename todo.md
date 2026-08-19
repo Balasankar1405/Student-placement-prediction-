@@ -1,0 +1,71 @@
+# Feature update checklist
+
+- [x] Upgrade the static project to full-stack auth-capable scaffolding.
+- [x] Add a student login badge with clear logged-out and logged-in states.
+- [x] Add client-side PDF report generation with the current prediction and profile summary.
+- [x] Add an interactive What-If scenario builder for skill additions and probability deltas.
+- [x] Add a dark mode toggle with persisted preference and accessible labels.
+- [x] Verify desktop/mobile rendering, interactions, and production build.
+- [x] Save the updated project checkpoint for delivery.
+- [x] Reconcile What-If skills against the current profile and apply selected additions without duplicate lifts.
+- [x] Capture a mobile verification pass for the updated dashboard flows.
+- [x] Save a new post-update checkpoint after the remaining validation tasks.
+- [x] Add automatic top-three skill recommendations to the What-If builder.
+- [x] Add a visual current-vs-company skill gap analysis chart.
+- [x] Add authenticated prediction history storage, API procedures, and history page.
+- [x] Wire dashboard navigation and action controls to open working sections or routes.
+- [x] Verify the new desktop/mobile flows and save a fresh checkpoint.
+- [x] Relabel the skill-gap chart as an illustrative market benchmark and document that live company/job-post data is a future connector.
+- [x] Wire every remaining visible action to a destination section or explanatory panel.
+- [x] Save a new checkpoint after the final gap-resolution pass.
+- [x] Add a verified Settings destination so the sidebar control is not inert.
+- [x] Save the final post-fix checkpoint.
+- [x] Add prediction-history trend charts and comparison deltas over time.
+- [x] Add secure shareable report links with owner-controlled privacy and revocation.
+- [x] Add PDF resume upload with server-side storage and structured AI extraction of CGPA and skills.
+- [x] Add a clear calculation explainer and student input requirements guide.
+- [x] Add a polished education-themed login page with user ID/password entry and OAuth-safe authentication handling.
+- [x] Audit all visible controls and enable or clearly label any remaining unavailable options.
+- [x] Add regression tests, run typecheck/build, verify responsive flows, and save a new checkpoint.
+- [x] Create and validate a reusable Student Placement Prediction workflow skill with bundled references/templates.
+- [x] Add configurable real Random Forest/XGBoost endpoint integration and replace the mock score path.
+- [x] Add model configuration status, loading/error/fallback states, and prediction audit metadata.
+- [x] Add privacy settings page with resume deletion and prediction-history clearing controls.
+- [x] Add protected admin dashboard with parsed-resume review, placement trends, and user management.
+- [x] Complete all Settings destinations and audit enabled/unavailable actions.
+- [x] Add regression tests, run typecheck/build, verify responsive/admin/privacy flows, validate the skill, and save a new checkpoint.
+- [x] Create a clearly labeled synthetic/sample placement dataset for demonstration only.
+- [x] Train and package a demonstrative model artifact for local mock inference.
+- [x] Add model-mode configuration, endpoint status, and demo-scoring disclosure in the dashboard.
+- [x] Complete student pages for overview, prediction, analytics, skill map, playbook, history, settings, privacy, resume import, sharing, and calculation methodology.
+- [x] Complete protected admin pages for overview, users, parsed resumes, placement trends, model status, and audit log.
+- [x] Finish the reusable student-placement-prediction-workflow skill and validate it.
+- [x] Add regression tests, run typecheck/build, verify responsive flows, and save a fresh checkpoint.
+- [x] Add explicit loading and error states for model status and prediction mutations.
+- [x] Implement true resume-file deletion or clearly label the remaining storage limitation.
+- [x] Add protected admin user-management actions plus model-status and audit-log sections.
+- [x] Run desktop/mobile visual verification for Privacy, Settings, and Admin pages.
+- [x] Save a new checkpoint after the final verification pass.
+- [x] Update the reusable workflow skill with admin export, secure deletion, explainability, and notification patterns.
+- [x] Add admin audit-report export with privacy-safe fields and secure parsed-resume deletion.
+- [x] Add visual feature-contribution breakdowns to prediction results.
+- [x] Add in-app notifications when the profile meets tracked company-skill benchmarks.
+- [x] Improve login page with user ID/password handoff, secure OAuth wording, and education imagery.
+- [x] Add regression tests, run typecheck/build, validate responsive flows, validate the updated skill, and save a new checkpoint.
+- [x] Add or inspect regression coverage and code evidence for privacy-safe audit export and secure parsed-resume file deletion, then re-run tests/build.
+- [x] Re-run skill-creator validation for the updated reusable workflow skill and record the result.
+- [x] Save a fresh checkpoint only after the final validation steps above are complete.
+- [x] Update the reusable workflow skill with notification-center, tooltip, and admin-filtering patterns.
+- [x] Add a navigation notification-center dropdown with alert filtering and mark-as-read controls.
+- [x] Add interactive tooltips explaining each score-contribution feature.
+- [x] Add admin department/graduation-year filters and trend sorting controls.
+- [x] Add regression tests, run typecheck/build, validate responsive flows and the updated skill, and save a new checkpoint.
+- [x] Add regression coverage for notification-center read/filter behavior and admin filtering/sorting, then re-run tests/build.
+- [x] Save a new checkpoint after the notification-center, tooltip, and admin-filter updates are fully validated.
+- [x] Save a new checkpoint after the notification-center, tooltip, and admin-filter updates are fully validated.
+- [x] Save a new checkpoint after the notification-center, tooltip, and admin-filter updates are fully validated.
+- [x] Update the reusable workflow skill with notification preferences, clear-all, chart export, and target-company benchmark patterns.
+- [x] Add notification settings modal with student preference controls and clear-all action.
+- [x] Add admin filtered trend chart export as image and PDF.
+- [x] Add target-company selector and benchmark comparison on the student dashboard.
+- [x] Add regression tests, run typecheck/build, validate responsive flows and the updated skill, and save a new checkpoint.
